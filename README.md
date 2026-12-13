@@ -5,7 +5,7 @@ A single-file, responsive website (HTML, CSS and JavaScript in one file) with an
 animated data-pipeline diagram, live GitHub profile and repository cards, a
 LinkedIn profile card, a dark/light theme and a visitor counter.
 
-**Live site:** _add your URL here_
+**Live site:** [_Click Me_](https://imudaypamu.github.io/Profile/)
 
 ## Highlights
 - Responsive, animated single-page design
